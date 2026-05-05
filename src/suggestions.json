@@ -1,0 +1,502 @@
+[
+  {
+    "title": "Why is Coimbatore famous?",
+    "desc": "Ask about Coimbatore",
+    "prompt": "Why is Coimbatore famous?"
+  },
+  {
+    "title": "Explain quantum computing",
+    "desc": "Learn something new",
+    "prompt": "Explain quantum computing"
+  },
+  {
+    "title": "Write a python script",
+    "desc": "For a basic task",
+    "prompt": "Write a python script to automate file renaming"
+  },
+  {
+    "title": "Give me a good recipe",
+    "desc": "For a quick dinner",
+    "prompt": "Give me a good recipe for a quick 30-minute dinner"
+  },
+  {
+    "title": "Explain Time Management",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Time Management in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Machine Learning",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Machine Learning."
+  },
+  {
+    "title": "Improve in Blockchain",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Blockchain."
+  },
+  {
+    "title": "Best practices for Space Exploration",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Space Exploration?"
+  },
+  {
+    "title": "History of Artificial Intelligence",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Artificial Intelligence."
+  },
+  {
+    "title": "Ideas for Space Exploration",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Space Exploration."
+  },
+  {
+    "title": "Future of Yoga",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Yoga?"
+  },
+  {
+    "title": "Evolution of Cybersecurity",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Cybersecurity over the decades."
+  },
+  {
+    "title": "Facts about Artificial Intelligence",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Artificial Intelligence."
+  },
+  {
+    "title": "Learn Blockchain fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Blockchain."
+  },
+  {
+    "title": "Explain Data Science",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Data Science in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Space Exploration",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Space Exploration."
+  },
+  {
+    "title": "Improve in European History",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in European History."
+  },
+  {
+    "title": "Best practices for Gardening",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Gardening?"
+  },
+  {
+    "title": "History of Digital Art",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Digital Art."
+  },
+  {
+    "title": "Ideas for Healthy Eating",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Healthy Eating."
+  },
+  {
+    "title": "Future of Renewable Energy",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Renewable Energy?"
+  },
+  {
+    "title": "Evolution of Artificial Intelligence",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Artificial Intelligence over the decades."
+  },
+  {
+    "title": "Facts about Digital Art",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Digital Art."
+  },
+  {
+    "title": "Learn Space Exploration fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Space Exploration."
+  },
+  {
+    "title": "Explain Machine Learning",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Machine Learning in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Photography",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Photography."
+  },
+  {
+    "title": "Improve in European History",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in European History."
+  },
+  {
+    "title": "Best practices for Personal Finance",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Personal Finance?"
+  },
+  {
+    "title": "History of Gardening",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Gardening."
+  },
+  {
+    "title": "Ideas for Blockchain",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Blockchain."
+  },
+  {
+    "title": "Future of Mental Health",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Mental Health?"
+  },
+  {
+    "title": "Evolution of Gardening",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Gardening over the decades."
+  },
+  {
+    "title": "Facts about Blockchain",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Blockchain."
+  },
+  {
+    "title": "Learn Startups fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Startups."
+  },
+  {
+    "title": "Explain Personal Finance",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Personal Finance in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Gardening",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Gardening."
+  },
+  {
+    "title": "Improve in Time Management",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Time Management."
+  },
+  {
+    "title": "Best practices for Space Exploration",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Space Exploration?"
+  },
+  {
+    "title": "History of Artificial Intelligence",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Artificial Intelligence."
+  },
+  {
+    "title": "Ideas for Digital Art",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Digital Art."
+  },
+  {
+    "title": "Future of Data Science",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Data Science?"
+  },
+  {
+    "title": "Evolution of Yoga",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Yoga over the decades."
+  },
+  {
+    "title": "Facts about Photography",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Photography."
+  },
+  {
+    "title": "Learn Artificial Intelligence fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Artificial Intelligence."
+  },
+  {
+    "title": "Explain Startups",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Startups in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Web Development",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Web Development."
+  },
+  {
+    "title": "Improve in Web Development",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Web Development."
+  },
+  {
+    "title": "Best practices for Startups",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Startups?"
+  },
+  {
+    "title": "History of Web Development",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Web Development."
+  },
+  {
+    "title": "Ideas for Creative Writing",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Creative Writing."
+  },
+  {
+    "title": "Future of Blockchain",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Blockchain?"
+  },
+  {
+    "title": "Evolution of Personal Finance",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Personal Finance over the decades."
+  },
+  {
+    "title": "Facts about Blockchain",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Blockchain."
+  },
+  {
+    "title": "Learn Gardening fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Gardening."
+  },
+  {
+    "title": "Explain European History",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of European History in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Cybersecurity",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Cybersecurity."
+  },
+  {
+    "title": "Improve in Artificial Intelligence",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Artificial Intelligence."
+  },
+  {
+    "title": "Best practices for Cybersecurity",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Cybersecurity?"
+  },
+  {
+    "title": "History of Space Exploration",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Space Exploration."
+  },
+  {
+    "title": "Ideas for European History",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to European History."
+  },
+  {
+    "title": "Future of Healthy Eating",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Healthy Eating?"
+  },
+  {
+    "title": "Evolution of Data Science",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Data Science over the decades."
+  },
+  {
+    "title": "Facts about Digital Art",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Digital Art."
+  },
+  {
+    "title": "Learn Web Development fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Web Development."
+  },
+  {
+    "title": "Explain Time Management",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Time Management in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Web Development",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Web Development."
+  },
+  {
+    "title": "Improve in Personal Finance",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Personal Finance."
+  },
+  {
+    "title": "Best practices for Artificial Intelligence",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Artificial Intelligence?"
+  },
+  {
+    "title": "History of Digital Art",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Digital Art."
+  },
+  {
+    "title": "Ideas for Meditation",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Meditation."
+  },
+  {
+    "title": "Future of Data Science",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Data Science?"
+  },
+  {
+    "title": "Evolution of Cybersecurity",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Cybersecurity over the decades."
+  },
+  {
+    "title": "Facts about Time Management",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Time Management."
+  },
+  {
+    "title": "Learn Machine Learning fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Machine Learning."
+  },
+  {
+    "title": "Explain Blockchain",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Blockchain in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Web Development",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Web Development."
+  },
+  {
+    "title": "Improve in Blockchain",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Blockchain."
+  },
+  {
+    "title": "Best practices for Machine Learning",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Machine Learning?"
+  },
+  {
+    "title": "History of Space Exploration",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Space Exploration."
+  },
+  {
+    "title": "Ideas for Meditation",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Meditation."
+  },
+  {
+    "title": "Future of Healthy Eating",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Healthy Eating?"
+  },
+  {
+    "title": "Evolution of Data Science",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Data Science over the decades."
+  },
+  {
+    "title": "Facts about Web Development",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Web Development."
+  },
+  {
+    "title": "Learn Photography fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Photography."
+  },
+  {
+    "title": "Explain Machine Learning",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Machine Learning in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Renewable Energy",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Renewable Energy."
+  },
+  {
+    "title": "Improve in Cybersecurity",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Cybersecurity."
+  },
+  {
+    "title": "Best practices for Photography",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Photography?"
+  },
+  {
+    "title": "History of Digital Art",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Digital Art."
+  },
+  {
+    "title": "Ideas for Mental Health",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Mental Health."
+  },
+  {
+    "title": "Future of Blockchain",
+    "desc": "Predictive analysis",
+    "prompt": "What do experts predict for the future of Blockchain?"
+  },
+  {
+    "title": "Evolution of Blockchain",
+    "desc": "Historical context",
+    "prompt": "Explain the evolution and major milestones of Blockchain over the decades."
+  },
+  {
+    "title": "Facts about Gardening",
+    "desc": "Fun facts",
+    "prompt": "List 5 of the most interesting and mind-blowing facts about Gardening."
+  },
+  {
+    "title": "Learn Personal Finance fast",
+    "desc": "Study plan",
+    "prompt": "Create a 30-day study plan to learn the fundamentals of Personal Finance."
+  },
+  {
+    "title": "Explain Web Development",
+    "desc": "Learn the basics",
+    "prompt": "Explain the core concepts of Web Development in simple terms to a beginner."
+  },
+  {
+    "title": "A story about Digital Art",
+    "desc": "Creative writing",
+    "prompt": "Write a short, engaging story about Digital Art."
+  },
+  {
+    "title": "Improve in Blockchain",
+    "desc": "Get better at it",
+    "prompt": "Give me a step-by-step guide on how to improve my skills in Blockchain."
+  },
+  {
+    "title": "Best practices for Web Development",
+    "desc": "Professional tips",
+    "prompt": "What are the industry best practices for Web Development?"
+  },
+  {
+    "title": "History of Photography",
+    "desc": "Quick overview",
+    "prompt": "Provide a brief summary of the history and origins of Photography."
+  },
+  {
+    "title": "Ideas for Space Exploration",
+    "desc": "Brainstorming",
+    "prompt": "Give me 5 unique project ideas related to Space Exploration."
+  }
+]
